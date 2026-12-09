@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desarrollo Web - Sistema de Gestión de Vuelos</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #06b6d4 100%);
+      color: #f8fafc;
+    }
+
+    .card {
+      max-width: 720px;
+      width: 100%;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 20px;
+      padding: 40px 36px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.55);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.18);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+      background: linear-gradient(90deg, #ffffff, #7dd3fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    h2 {
+      font-size: clamp(1.1rem, 2.2vw, 1.35rem);
+      font-weight: 400;
+      color: #cbd5e1;
+      line-height: 1.5;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style: disc inside;
+      color: #e2e8f0;
+      line-height: 1.65;
+      font-size: 1rem;
+      margin-bottom: 14px;
+    }
+
+    p {
+      color: #e2e8f0;
+      line-height: 1.65;
+      font-size: 1rem;
+    }
+
+    .meta {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(148, 163, 184, 0.25);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: #94a3b8;
+    }
+
+    .meta ul {
+      margin-top: 6px;
+      margin-bottom: 0;
+      color: #94a3b8;
+      font-size: 0.92rem;
+    }
+
+    .meta strong {
+      color: #f1f5f9;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Desarrollo Web · Semana 2</span>
+
+    <header>
+      <h1>Sistema de Gestión de Vuelos</h1>
+      <h2>Plataforma web para consultar rutas, horarios, disponibilidad y reservas de vuelos de forma rápida y organizada</h2>
+      <h3>Desarrollado por</h3>
+      <ul>
+        <li>Daniel Luzuriaga</li>
+        <li>Juan Perez</li>
+      </ul>
+    </header>
+
+    <footer class="meta">
+      <span><strong>Universidad Estatal Amazónica</strong></span>
+      <div>
+        <strong>Autores:</strong>
+        <ul>
+          <li>Daniel Luzuriaga</li>
+          <li>Juan Perez</li>
+        </ul>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
