@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gestión de Vuelos - Semana 3</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background-color: #0f172a;
+      color: #f8fafc;
+    }
+
+    header {
+      background-color: #1e293b;
+      padding: 20px;
+      border-bottom: 1px solid #334155;
+    }
+
+    header h1 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .contenedor-principal {
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 24px;
+    }
+
+    section,
+    article,
+    aside {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #7dd3fc;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      color: #38bdf8;
+      margin: 14px 0 8px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: #e2e8f0;
+    }
+
+    ul.lista-servicios {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    ul.lista-servicios li {
+      margin-bottom: 6px;
+    }
+
+    img.imagen-proyecto {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-top: 12px;
+    }
+
+    .video-contenedor {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    .video-contenedor iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    a {
+      color: #7dd3fc;
+    }
+
+    footer {
+      background-color: #1e293b;
+      border-top: 1px solid #334155;
+      text-align: center;
+      padding: 18px;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .contenedor-principal {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sistema de Gestión de Vuelos</h1>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#quienes-somos">Quiénes Somos</a></li>
+        <li><a href="#servicios">Servicios o Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contenedor-principal">
+    <main>
+      <section id="inicio">
+        <h2>Inicio</h2>
+        <article>
+          <h3>Bienvenido a nuestra plataforma</h3>
+          <p>
+            El Sistema de Gestión de Vuelos es una propuesta web orientada a centralizar la consulta de rutas aéreas, horarios de salida y llegada, disponibilidad de asientos y gestión de reservas de manera ágil y ordenada.
+          </p>
+          <p>
+            En este avance de la Semana 3 evolucionamos nuestra tarjeta inicial de presentación hacia una estructura semántica completa de HTML5.
+          </p>
+        </article>
+      </section>
+
+      <section id="quienes-somos">
+        <h2>Quiénes Somos</h2>
+        <article>
+          <p>
+            Somos un equipo de estudiantes de la Universidad Estatal Amazónica enfocados en el desarrollo de aplicaciones web funcionales y bien estructuradas. Nuestro Sistema de Gestión de Vuelos nace con la finalidad de facilitar la organización operativa de rutas, itinerarios, pasajeros y reservas dentro de un entorno digital claro y accesible. A lo largo del curso aplicamos buenas prácticas de marcado HTML5, jerarquía de encabezados, navegación interna y diseño adaptable para que cada sección cumpla un propósito específico. Creemos que una buena estructura semántica mejora tanto el mantenimiento del código como la experiencia de quienes consultan información de vuelos, horarios y servicios disponibles en la plataforma, sentando las bases para futuras integraciones de datos y funcionalidades interactivas.
+          </p>
+          <img
+            class="imagen-proyecto"
+            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80"
+            alt="Ala de avión sobre las nubes representando el Sistema de Gestión de Vuelos"
+          >
+        </article>
+      </section>
+
+      <section id="servicios">
+        <h2>Servicios o Productos</h2>
+        <article>
+          <p>Funcionalidades y módulos principales contemplados para la plataforma:</p>
+          <ul class="lista-servicios">
+            <li>Consulta de rutas nacionales e internacionales y trayectos disponibles.</li>
+            <li>Visualización de horarios de embarque, despegue y llegada en tiempo organizado.</li>
+            <li>Control de disponibilidad de asientos y estados de vuelo.</li>
+            <li>Registro y seguimiento básico de reservas de pasajeros.</li>
+            <li>Panel informativo de tarifas y condiciones generales de viaje.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="video-referencia">
+        <h2>Video Relacionado con el Proyecto</h2>
+        <article>
+          <p>Recurso audiovisual de referencia sobre aviación y operación aérea:</p>
+          <div class="video-contenedor">
+            <iframe
+              src="https://www.youtube.com/embed/-bEy21-MUTc"
+              title="Video relacionado con el proyecto de gestión de vuelos"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </article>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <article>
+          <p><strong>Correo electrónico:</strong> <a href="mailto:gestionvuelos@ejemplo">gestionvuelos@ejemplo</a></p>
+          <p><strong>Teléfono:</strong> <a href="tel:+593990000000">+593 99 000 0000</a></p>
+          <p><strong>Dirección:</strong></p>
+          <p>
+            <strong>Redes sociales:</strong>
+            <a href="https://github.com/DanielLuzuriaga/Desarrollo-de-Aplicaciones-Web-UEA-L-UFPTI-004-C" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <aside aria-label="Información complementaria">
+      <h2>Información Complementaria</h2>
+      <p><strong>Horarios de atención:</strong> Lunes a viernes de 08:00 a 17:00 y sábados de 09:00 a 13:00.</p>
+      <p><strong>Aviso de avance:</strong> Versión académica correspondiente al Avance 3/4 de la Unidad 1 en HTML5.</p>
+      <p><strong>Recomendación al viajar:</strong> Verifica tu documentación y preséntate con anticipación en el counter o puerta de embarque.</p>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Estudiantes / Autores: Daniel Luzuriaga y Juan Perez · Asignatura: Desarrollo de Aplicaciones Web · Año: 2026</p>
+  </footer>
+</body>
+</html>
