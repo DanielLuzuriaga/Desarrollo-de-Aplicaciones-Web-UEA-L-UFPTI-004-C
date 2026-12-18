@@ -1,0 +1,221 @@
+/* Reinicio básico y modelo de caja (Box Model) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+/* Encabezado y navegación */
+.encabezado-sitio {
+  background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%);
+  border-bottom: 1px solid #334155;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  padding: 6px 0;
+}
+
+.titulo-marca {
+  color: #38bdf8 !important;
+  letter-spacing: 0.3px;
+}
+
+.navbar-nav .nav-link {
+  color: #e2e8f0;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Pseudo-clase :hover en navegación */
+.navbar-nav .nav-link:hover {
+  color: #38bdf8;
+}
+
+/* Bloques de secciones principales */
+.seccion-bloque {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.45);
+}
+
+/* Sección Inicio (Hero con gradiente CSS3) */
+.hero-vuelos {
+  background: linear-gradient(135deg, #1e293b 0%, #0c4a6e 100%);
+  border: 1px solid #0284c7;
+}
+
+.titulo-hero {
+  color: #f0f9ff;
+  font-weight: 700;
+  font-size: 2.1rem;
+}
+
+.titulo-seccion {
+  color: #7dd3fc;
+  font-weight: 700;
+  border-left: 4px solid #38bdf8;
+  padding-left: 12px;
+}
+
+p {
+  color: #e2e8f0;
+}
+
+/* Selectores de atributo avanzados (CSS3) */
+a[href^="mailto"],
+a[href^="tel"] {
+  color: #7dd3fc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a[href^="mailto"]:hover,
+a[href^="tel"]:hover {
+  color: #bae6fd;
+  text-decoration: underline;
+}
+
+/* Botón personalizado con gradiente, sombra y transición (CSS3) */
+.btn-vuelo-primario {
+  background: linear-gradient(90deg, #0284c7, #38bdf8);
+  color: #0f172a;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.3);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+}
+
+.btn-vuelo-primario:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 18px rgba(56, 189, 248, 0.5);
+  color: #020617;
+}
+
+/* Imagen responsiva con transición suave */
+.imagen-proyecto {
+  border-radius: 12px;
+  border: 2px solid #334155;
+  transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.imagen-proyecto:hover {
+  transform: scale(1.02);
+  border-color: #38bdf8;
+}
+
+/* Tarjetas de Servicios con efectos CSS3 */
+.tarjeta-servicio {
+  background-color: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.tarjeta-servicio:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+  box-shadow: 0 10px 22px rgba(56, 189, 248, 0.18);
+}
+
+.tarjeta-servicio .card-text {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+/* Lista colapsable y selector estructural :nth-child */
+.bloque-lista-resumen {
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+}
+
+.lista-servicios li {
+  margin-bottom: 6px;
+  color: #e2e8f0;
+}
+
+.lista-servicios li:nth-child(odd) {
+  color: #bae6fd;
+}
+
+/* Formulario de contacto */
+.formulario-contacto {
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.formulario-contacto .form-control {
+  background-color: #1e293b;
+  border: 1px solid #475569;
+  color: #f8fafc;
+}
+
+.formulario-contacto .form-control::placeholder {
+  color: #94a3b8;
+}
+
+.formulario-contacto .form-control:focus {
+  background-color: #1e293b;
+  color: #ffffff;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.25);
+}
+
+/* Barra lateral (aside) */
+.tarjeta-lateral {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 10px;
+}
+
+/* Pie de página */
+.pie-sitio {
+  background-color: #020617;
+  border-top: 1px solid #334155;
+  color: #cbd5e1;
+}
+
+/* =========================================================
+   MEDIA QUERIES (Diseño Responsivo CSS3)
+   ========================================================= */
+
+/* Tabletas y pantallas medianas (<= 992px) */
+@media (max-width: 992px) {
+  .titulo-hero {
+    font-size: 1.8rem;
+  }
+}
+
+/* Teléfonos móviles y pantallas pequeñas (<= 600px) */
+@media (max-width: 600px) {
+  .titulo-hero {
+    font-size: 1.45rem;
+  }
+
+  .seccion-bloque {
+    padding: 16px !important;
+    border-radius: 10px;
+  }
+
+  .titulo-seccion {
+    font-size: 1.25rem;
+  }
+
+  .btn-vuelo-primario,
+  .hero-vuelos .btn-outline-info {
+    width: 100%;
+  }
+}
